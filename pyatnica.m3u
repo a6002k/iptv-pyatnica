@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,Пятница (поток 1)
+http://31.148.5.241/kanal_16/index.m3u8
+#EXTINF:-1,Пятница (поток 2)
+http://flussonic.linkintel.ru/Pyatnica/index.m3u8
+#EXTINF:-1,Пятница (поток 3)
+https://vod.tuva.ru/friday/index.m3u8
